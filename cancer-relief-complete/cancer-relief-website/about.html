@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us – Cancer Relief India</title>
+    <meta
+      name="description"
+      content="Learn about Cancer Relief India – our mission, vision, values and the team behind our non‑profit organisation providing relief to cancer patients and their families."
+    />
+    <meta property="og:title" content="About – Cancer Relief India" />
+    <meta property="og:description" content="Learn about our mission and meet the team behind Cancer Relief India." />
+    <meta property="og:image" content="./images/hero.png" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;700&display=swap');
+      body { font-family: 'Inter', sans-serif; color: #2d2d2d; line-height: 1.6; }
+      h1,h2,h3,h4 { font-family: 'Playfair Display', serif; font-weight: 700; color: #3a0ca3; }
+    </style>
+  </head>
+  <body class="bg-gray-50 flex flex-col min-h-screen">
+    <!-- Navigation -->
+    <header class="bg-white shadow">
+      <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center space-x-2">
+          <div class="h-8 w-8 bg-purple-600 rounded-full"></div>
+          <span class="text-xl font-bold text-purple-800">Cancer Relief India</span>
+        </div>
+        <div class="hidden md:flex space-x-8">
+          <a href="index.html" class="text-gray-700 hover:text-purple-700 font-medium">Home</a>
+          <a href="about.html" class="text-purple-700 font-medium">About</a>
+          <a href="stories.html" class="text-gray-700 hover:text-purple-700 font-medium">Stories</a>
+          <a href="events.html" class="text-gray-700 hover:text-purple-700 font-medium">Events</a>
+          <a href="get-involved.html" class="text-gray-700 hover:text-purple-700 font-medium">Get Involved</a>
+          <a href="contact.html" class="text-gray-700 hover:text-purple-700 font-medium">Contact</a>
+          <a href="donate.html" class="px-4 py-2 bg-purple-600 text-white rounded shadow hover:bg-purple-700">Donate</a>
+        </div>
+        <button id="menu-btn" class="md:hidden text-purple-700 focus:outline-none">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" viewBox="0 0 24 24" fill="currentColor"><path d="M4 5h16M4 12h16M4 19h16" /></svg>
+        </button>
+      </nav>
+      <div id="mobile-menu" class="md:hidden hidden bg-white shadow-md">
+        <a href="index.html" class="block px-6 py-2 border-b text-gray-700 hover:bg-purple-50">Home</a>
+        <a href="about.html" class="block px-6 py-2 border-b text-purple-700">About</a>
+        <a href="stories.html" class="block px-6 py-2 border-b text-gray-700 hover:bg-purple-50">Stories</a>
+        <a href="events.html" class="block px-6 py-2 border-b text-gray-700 hover:bg-purple-50">Events</a>
+        <a href="get-involved.html" class="block px-6 py-2 border-b text-gray-700 hover:bg-purple-50">Get Involved</a>
+        <a href="contact.html" class="block px-6 py-2 border-b text-gray-700 hover:bg-purple-50">Contact</a>
+        <a href="donate.html" class="block px-6 py-2 text-white bg-purple-600 hover:bg-purple-700">Donate</a>
+      </div>
+    </header>
+
+    <!-- Hero section for About -->
+    <section class="relative h-64 flex items-center justify-center text-center" style="background-image: url('images/hero.png'); background-size: cover; background-position: center;">
+      <div class="absolute inset-0 bg-white/50 backdrop-blur-md"></div>
+      <div class="relative z-10 px-6">
+        <h1 class="text-4xl md:text-5xl font-bold text-purple-800">About Us</h1>
+        <p class="mt-4 text-gray-700 max-w-2xl mx-auto">Learn who we are, why we exist and how we are making a difference in the fight against cancer.</p>
+      </div>
+    </section>
+
+    <main class="flex-grow">
+      <!-- Mission & Vision -->
+      <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+          <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+              <h2 class="text-3xl font-bold mb-4">Our Mission</h2>
+              <p class="text-gray-700 mb-4">Cancer Relief India is dedicated to offering emotional, financial and logistical support to those battling cancer and their loved ones. We strive to create awareness, improve access to treatment and provide holistic care, especially for under‑privileged communities across India.</p>
+              <h2 class="text-3xl font-bold mb-4">Our Vision</h2>
+              <p class="text-gray-700">We envision a world where every cancer patient receives the compassion and care they deserve, regardless of their economic status. We aim to empower communities with knowledge, compassion and resources to make cancer care accessible and dignified.</p>
+            </div>
+            <div class="md:pl-12">
+              <h2 class="text-3xl font-bold mb-4">Our Values</h2>
+              <ul class="space-y-4 text-gray-700">
+                <li><strong>Compassion:</strong> We lead with empathy and kindness in all our interactions.</li>
+                <li><strong>Transparency:</strong> We operate with honesty and accountability, ensuring donations are utilised responsibly.</li>
+                <li><strong>Inclusivity:</strong> We support patients from diverse backgrounds without discrimination.</li>
+                <li><strong>Community:</strong> We build partnerships and encourage volunteerism to strengthen our impact.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Story Section -->
+      <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+          <h2 class="text-3xl font-bold text-center mb-8">Our Story</h2>
+          <p class="max-w-4xl mx-auto text-gray-700 leading-relaxed">Founded in 2015 by a group of survivors and compassionate medical professionals, Cancer Relief India began as a small support group for families affected by cancer. Recognising the immense financial and emotional burdens faced by patients, we expanded our mission to include counselling services, financial aid, awareness workshops and logistical support for treatment. Today, we serve hundreds of families across India, advocate for patient rights and collaborate with hospitals and community organisations to improve care access. We remain committed to amplifying voices, spreading awareness and nurturing hope.</p>
+        </div>
+      </section>
+      <!-- Team Section -->
+      <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+          <h2 class="text-3xl font-bold text-center mb-12">Our Leadership</h2>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-10 text-center">
+            <div class="bg-gray-50 p-6 rounded-lg shadow">
+              <div class="h-24 w-24 mx-auto mb-4 rounded-full bg-purple-200"></div>
+              <h3 class="text-xl font-semibold text-purple-700 mb-1">Dr. Aruna S.</h3>
+              <p class="text-sm text-gray-600 mb-3">Founder & Chairperson</p>
+              <p class="text-gray-700 text-sm">A medical oncologist and cancer survivor, Dr. Aruna founded Cancer Relief India to bridge gaps in care and support for patients.</p>
+            </div>
+            <div class="bg-gray-50 p-6 rounded-lg shadow">
+              <div class="h-24 w-24 mx-auto mb-4 rounded-full bg-purple-200"></div>
+              <h3 class="text-xl font-semibold text-purple-700 mb-1">Rajesh Kumar</h3>
+              <p class="text-sm text-gray-600 mb-3">Executive Director</p>
+              <p class="text-gray-700 text-sm">Rajesh brings over 15 years of experience in non‑profit management and leads our outreach and fundraising efforts.</p>
+            </div>
+            <div class="bg-gray-50 p-6 rounded-lg shadow">
+              <div class="h-24 w-24 mx-auto mb-4 rounded-full bg-purple-200"></div>
+              <h3 class="text-xl font-semibold text-purple-700 mb-1">Dr. Nisha Patel</h3>
+              <p class="text-sm text-gray-600 mb-3">Program Director</p>
+              <p class="text-gray-700 text-sm">As a public health expert, Dr. Patel oversees our patient services, advocacy initiatives and collaboration with medical partners.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Trust & Transparency Section -->
+      <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6 text-center">
+          <h2 class="text-3xl font-bold mb-6">Transparency & Trust</h2>
+          <p class="max-w-3xl mx-auto text-gray-700 mb-8">We are committed to ethical practices and financial transparency. Cancer Relief India is a registered trust under section 12A and 80G of the Income Tax Act, enabling donors to receive tax benefits. Annual reports and audit statements are published for public review.</p>
+          <div class="flex flex-col md:flex-row justify-center space-y-4 md:space-y-0 md:space-x-8">
+            <div class="flex items-center space-x-3">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2l4 -4m6 2a9 9 0 11-18 0a9 9 0 0118 0z" /></svg>
+              <span class="text-gray-700 font-medium">80G Tax Exempt</span>
+            </div>
+            <div class="flex items-center space-x-3">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2l4 -4m6 2a9 9 0 11-18 0a9 9 0 0118 0z" /></svg>
+              <span class="text-gray-700 font-medium">12A Registered</span>
+            </div>
+            <div class="flex items-center space-x-3">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2l4 -4m6 2a9 9 0 11-18 0a9 9 0 0118 0z" /></svg>
+              <span class="text-gray-700 font-medium">Audited Financials</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer (reuse same as index) -->
+    <footer class="bg-gray-900 text-gray-300 py-8 mt-auto">
+      <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div>
+          <h3 class="text-xl font-bold text-white mb-4">About</h3>
+          <p class="text-sm">Cancer Relief India is a non‑profit organisation providing emotional, financial and medical support to cancer patients and their families across India. We aim to spread hope, awareness and compassion.</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-bold text-white mb-4">Quick Links</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="about.html" class="hover:underline">About Us</a></li>
+            <li><a href="donate.html" class="hover:underline">Donate</a></li>
+            <li><a href="events.html" class="hover:underline">Events</a></li>
+            <li><a href="stories.html" class="hover:underline">Stories</a></li>
+            <li><a href="get-involved.html" class="hover:underline">Get Involved</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-xl font-bold text-white mb-4">Contact</h3>
+          <p class="text-sm">123 Hope Street, New Delhi, India</p>
+          <p class="text-sm">Phone: +91 98XX XXXXXX</p>
+          <p class="text-sm">Email: info@cancerreliefindia.org</p>
+          <div class="mt-4 flex space-x-4">
+            <a href="#" aria-label="Facebook" class="hover:text-purple-400"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.326v21.348c0 .733.593 1.326 1.325 1.326h11.494v-9.294h-3.128v-3.622h3.128v-2.671c0-3.099 1.893-4.787 4.659-4.787 1.325 0 2.463.099 2.794.143v3.24h-1.918c-1.504 0-1.795.715-1.795 1.763v2.312h3.59l-.467 3.622h-3.123V24h6.116c.73 0 1.323-.593 1.323-1.325V1.326C24 .593 23.405 0 22.675 0z"/></svg></a>
+            <a href="#" aria-label="Twitter" class="hover:text-purple-400"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557a9.83 9.83 0 01-2.828.775 4.932 4.932 0 002.165-2.724 9.864 9.864 0 01-3.127 1.195 4.916 4.916 0 00-8.38 4.482C7.691 8.094 4.066 6.13 1.64 3.161a4.822 4.822 0 00-.666 2.475c0 1.708.87 3.214 2.188 4.096a4.904 4.904 0 01-2.228-.616v.062a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.224.085 4.936 4.936 0 004.604 3.417A9.867 9.867 0 010 19.54a13.94 13.94 0 007.548 2.212c9.058 0 14.009-7.512 14.009-14.009 0-.213-.005-.425-.014-.636A10.025 10.025 0 0024 4.557z"/></svg></a>
+            <a href="#" aria-label="Instagram" class="hover:text-purple-400"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 1.366.062 2.633.34 3.608 1.315.975.975 1.253 2.242 1.315 3.608.058 1.266.069 1.646.069 4.85s-.012 3.584-.07 4.85c-.062 1.366-.34 2.633-1.315 3.608-.975.975-2.242 1.253-3.608 1.315-1.266.058-1.646.069-4.85.069s-3.584-.012-4.85-.07c-1.366-.062-2.633-.34-3.608-1.315-.975-.975-1.253-2.242-1.315-3.608-.058-1.266-.069-1.646-.069-4.85s.012-3.584.07-4.85c.062-1.366.34-2.633 1.315-3.608.975-.975 2.242-1.253 3.608-1.315 1.266-.058 1.646-.069 4.85-.069zm0-2.163c-3.259 0-3.667.012-4.947.07-1.53.07-2.89.348-3.905 1.363C1.603 2.387 1.325 3.747 1.255 5.277 1.197 6.557 1.185 6.965 1.185 10.225s.012 3.667.07 4.947c.07 1.53.348 2.89 1.363 3.905 1.015 1.015 2.375 1.292 3.905 1.363 1.28.058 1.688.07 4.947.07s3.667-.012 4.947-.07c1.53-.07 2.89-.348 3.905-1.363 1.015-1.015 1.292-2.375 1.363-3.905.058-1.28.07-1.688.07-4.947s-.012-3.667-.07-4.947c-.07-1.53-.348-2.89-1.363-3.905-1.015-1.015-2.375-1.292-3.905-1.363-1.28-.058-1.688-.07-4.947-.07z"/><circle cx="12" cy="12" r="3.5"/><circle cx="18.406" cy="5.594" r="1.44"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="mt-8 text-center text-xs text-gray-500">
+        © <span id="current-year"></span> Cancer Relief India. All rights reserved.
+      </div>
+    </footer>
+
+    <script>
+      // Mobile menu toggle
+      document.getElementById('menu-btn').addEventListener('click', () => {
+        document.getElementById('mobile-menu').classList.toggle('hidden');
+      });
+      // Set current year
+      document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
